@@ -21,6 +21,7 @@ Firstly, the create.php file is used to create PDF files on the server for all o
 Secondly, the panoramio.php file is used as a proxy file to get Panoramio images for site polygons in the application. This file is needed to avoid the cross-domain issues that are caused by requesting the data from Panoramio directly from the Flash Application. This file also needs to be in the CSN\folder on the web server.
 ### Flex Application
 The Flex Application can be deployed using the following procedure. If the application has not been recompiled (i.e. it is just being from one machine to another) then you can go straight to the final step.
+
 1. In FlashBuilder compile the application (Project | Export Release build) to a suitable folder (e.g. /Users/andrewcottam/Sites/csn) - you will need to click on Choose Source Files… to make sure it compiles the source properly. Make sure that there are no Git locks otherwise it wont compile. If there are you need to delete them in Terminal.
 1. In the deployment folder delete the default.html file and rename the csn.html file to default.html
 1. Open the default.html file and paste in the following Google Tracking Code just before the </head> section:
