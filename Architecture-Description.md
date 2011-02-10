@@ -1,4 +1,3 @@
-# Architecture
 The overall architecture of the CSN application is a Adobe Flash application running in a browser accessing and using a number of REST and SOAP based services from a server. These services are delivered through ArcGIS Server (for mapping services) and SOAP (for non-spatial services) and also from a number of external data providers (ESRI and Microsoft).
 
 The server side architecture is a fully normalised ESRI ArcSDE database (using Microsoft SQL Server 2008 database) with spatial views. These tables and views are published in 5 web services that are accessed in the web application. These services correspond to the main pages in the user interface: species, sites, reports, contextual maps (AEWA boundary, gap and demo sites) and a map service dedicated to the IWC time-series data since there are over 60 million records.
