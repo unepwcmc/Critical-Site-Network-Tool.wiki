@@ -16,3 +16,7 @@ Documentation for the tables, views and spatial views has been produced using SQ
 
 ## Security 
 The SQL Server Database is available on \\wcmc-gis-03\ using the instance name'SQL2008'. The database uses mixed authentication and the SDE user is the owner of all of the database objects. Passwords are available from the IT section.
+
+## Backup and Recovery
+The SQL Server Database is not updated on a regular basis and so backups are done on an ad hoc basis as and when they are needed. 
+
