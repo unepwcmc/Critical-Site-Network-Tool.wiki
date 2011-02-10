@@ -19,13 +19,10 @@ Firstly, the create.php file is used to create PDF files on the server for all o
 
 Secondly, the panoramio.php file is used as a proxy file to get Panoramio images for site polygons in the application. This file is needed to avoid the cross-domain issues that are caused by requesting the data from Panoramio directly from the Flash Application. This file also needs to be in the CSN\folder on the web server.
 ### Flex Application
-
-
-
-1. In FlashBuilder compile the application (Project | Export Release build) to a suitable folder (e.g. /Users/andrewcottam/Sites/csn) - you will need to click on Choose Source Files… to make sure it compiles the source properly.
-	There are some issues with compiling the source files where the Git files lock the source files and it wont compile - haven't resolved it yet
-2. In the deployment folder delete the default.html file and rename the csn.html file to default.html
-3. Open the default.html file and paste in the following Google Tracking Code just before the </head> section:
+The Flex Application can be deployed using the following procedure. If the application has not been recompiled (i.e. it is just being from one machine to another) then you can go straight to the final step.
+1. In FlashBuilder compile the application (Project | Export Release build) to a suitable folder (e.g. /Users/andrewcottam/Sites/csn) - you will need to click on Choose Source Files… to make sure it compiles the source properly. Make sure that there are no Git locks otherwise it wont compile. If there are you need to delete them in Terminal.
+1. In the deployment folder delete the default.html file and rename the csn.html file to default.html
+1. Open the default.html file and paste in the following Google Tracking Code just before the </head> section:
 
 		<script type="text/javascript">
 
@@ -41,7 +38,7 @@ Secondly, the panoramio.php file is used as a proxy file to get Panoramio images
 
 		</script>
 
-4. Rename the compiled csn.swf file to something new, e.g. CSNv2.swf
-5. Edit the default.html file and change all occurrences of the the old swf file to the new filename, e.g. swfobject.embedSWF("CSNv2.swf", "flashContent", "100%", "100%", swfVersionStr, xiSwfUrlStr, flashvars, params, attributes);
-6. Save the container page and test in the browser
-7. Copy all of the files and move to the web server
+1. Rename the compiled csn.swf file to something new, e.g. CSNv2.swf
+1. Edit the default.html file and change all occurrences of the the old swf file to the new filename, e.g. swfobject.embedSWF("CSNv2.swf", "flashContent", "100%", "100%", swfVersionStr, xiSwfUrlStr, flashvars, params, attributes);
+1. Save the container page and test in the browser.
+1. Copy all of the files and move to the web server.
