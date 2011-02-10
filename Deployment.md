@@ -1,6 +1,7 @@
 # Deployment
 ## Server Requirements
-The server must have the following software installed, licensed and working properly.
+The server must have the following software installed, licensed and working properly:
+
 * Microsoft SQL Server 2008 R2 Web Edition
 * ArcGIS Server 10 Advanced Edition
 * ArcSDE 10
