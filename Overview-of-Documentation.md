@@ -5,5 +5,5 @@ The documentation for the Critical Sites Network tool is separated into a number
 * [[SOAP Services Description]]
 * [[REST Services Description]]
 * [[Database Description]]
-* [[Update Mechanism]]
+* [[Update Procedures]]
 * [[Deployment]]
