@@ -1,3 +1,4 @@
+# Deployment
 ## Server Requirements
 The server must have the following software installed, licensed and working properly:
 * Microsoft SQL Server 2008 R2 Web Edition
