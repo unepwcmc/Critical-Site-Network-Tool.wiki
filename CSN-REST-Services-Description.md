@@ -1,1 +1,7 @@
-a
+The server side architecture is a fully normalised ESRI ArcSDE database (using Microsoft SQL Server 2008 database) with spatial views. These tables and views are published in 5 Map Services using ArcGIS Server 10. These services can be accessed in the web application or using any tool that can consume REST services. There is currently no support in these Map Services for any OGC standards (e.g. WFS, WMS etc) or Google Earth KML services. 
+
+The services themselves correspond to the main pages in the user interface: species, sites, reports, contextual maps (AEWA boundary, gap and demo sites) and a map service dedicated to the IWC time-series data since there are over 60 million records.
+
+Each of the REST Services is described in the REST endpoint. These REST endpoints can be accessed from the ArcGIS Server REST Services Directory: [http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN](http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN). Within each REST service each of the layers/tables is also documented although there is currently a bug in ArcGIS Server 10 that does not show the description for a table.
+
+The REST services can be viewed in other client tools, other than the CSN tool. To access the services using other client tools in the Services Directory click on the Map Service and at the top there are a set of links to open the services in other tools.
