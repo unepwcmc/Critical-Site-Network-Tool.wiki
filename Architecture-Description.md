@@ -1,8 +1,10 @@
+# Architecture Description
+## Overview
 The overall architecture of the CSN application is a Adobe Flash application running in a browser accessing and using a number of REST and SOAP based services from a server. These services are delivered through ArcGIS Server (for mapping services) and SOAP (for non-spatial services) and also from a number of external data providers (ESRI and Microsoft).
 
 The server side architecture is a fully normalised ESRI ArcSDE database (using Microsoft SQL Server 2008 database) with spatial views. These tables and views are published in 5 web services that are accessed in the web application. These services correspond to the main pages in the user interface: species, sites, reports, contextual maps (AEWA boundary, gap and demo sites) and a map service dedicated to the IWC time-series data since there are over 60 million records.
 
-# User interface design
+## User interface design
 The user interface has been implemeted using Adobe Flash Builder and it is structured into a number of components which are shown at various times in the user interface. The CSN class is the main application class for the Critical Site Network tool. It includes many of the user interface components, including the map component and the floating panel that contains all of the species, sites, and reports pages.The main components within this class are described below:
 
 The information panel (or infoPanel) is the main component that the user interacts with and contains pages specific to what the user has selected, e.g. if a species has been selected then a species box is loaded into the infoPanel.
@@ -11,7 +13,7 @@ The navigation toolbar is shown at the top of the screen and allows the user to 
 The legend component is a floating box that shows all of the symbols for those layers that are currently on the map
 Data boxes are shown when a user clicks in a check box next to a 'tool'. A tool is an item in the infoPanel which has a title and a description and allows the user to turn the information on/off.
 
-# Typical Lifecycle
+## Typical Lifecycle
 The typical life cycle of a page request in the CSN application is the following:
 
 1. The user loads the CSN.swf file in their browser
