@@ -1,4 +1,4 @@
-# Update mechanism
+# Update Procedures
 ## Background
 The original aim of the Critical Site Network tool was to live link the tool to the constituent datasets using Web Services (i.e. to the original data providers, so for example if a protected area is updated at UNEP-WCMC then this updated protected area is immediately visible in the CSN tool with no additional work). This approach has a number of benefits the most important of which is the long term sustainability of the tool. 
 
