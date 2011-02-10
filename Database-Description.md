@@ -1,6 +1,6 @@
 # Database Description
 ## Architecture
-The database architecture for the Critical Site Network tool is a SQL Server 2008 R2 database that is runnning on the same machine as the web application. This database has a set of native SQL tables and views which are used in the SOAP services (see [[CSN SOAP Services Description]]) and also a set of SDE Feature Classes and Tables which are used in ArcSDE. All of these objects belong to the SDE user.
+The database architecture for the Critical Site Network tool is a SQL Server 2008 R2 database that is runnning on the same machine as the web application. This database has a set of native SQL tables and views which are used in the SOAP services (see [[SOAP Services Description]]) and also a set of SDE Feature Classes and Tables which are used in ArcSDE. All of these objects belong to the SDE user.
 
 In general terms the database comprises the following components:
 * Core tables managing non-spatial data, e.g. species, sites, flyways, count data
