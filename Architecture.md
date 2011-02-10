@@ -1,4 +1,4 @@
-# Architecture Description
+# Architecture
 ## Overview
 The overall architecture of the CSN application is a Adobe Flash application running in a browser accessing and using a number of REST and SOAP based services from a server. These services are delivered through ArcGIS Server (for mapping services) and SOAP (for non-spatial services) and also from a number of external data providers (ESRI and Microsoft).
 
