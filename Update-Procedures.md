@@ -24,6 +24,9 @@ If new species flyway polygons are created then the data in FLYWAYPOLYGONS will 
 ### Species data
 All of the species count data for critical sites and IBAs is updated automatically through views and spatial views so there are no additional processing steps that need to be done when importing new species data.
 
+### Flyways data
+The one exception to data updates is currently in the Flyways table. If the flyway name is updated then the Name will also need to be updated in the FLYWAYPOLYGON feature class. The change will cascade to all other views.
+
 ### Protected areas and/or Ramsar data
 These datasets are snapshots of other dynamically changing datasets that will need to be updated on an ad hoc basis whenever the source datasets are updated. The long-term vision of the project is to link dynamically to the protectedplanet.net website so that the data comes directly from there in the future. For now, a manual update to the feature classes are required.
 
