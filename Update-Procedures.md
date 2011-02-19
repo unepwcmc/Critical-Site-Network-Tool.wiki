@@ -6,6 +6,8 @@ However, the tool does not currently use a live link to the constituent datasets
 
 The steps below outline the overall update procedures for new data relating to Critical Sites, Important Bird Areas, International Waterbird Counts, Protected Areas etc. In nearly all cases a simple amendment in SQL Server is all that is necessary where a data change is needed. If new records are to be appended then the procedure is more complicated. The first step in these cases is to reconcile the new data into the table before any of the following update procedures are followed. For example, if a new set of IWC sites are acquired and need to be updated, there will be a number of queries that will need to be run to reconcile the new records with the existing data before the related counts can be considered.
 
+NOTE: This documentation is subject to change and will be significantly updated when the first update of the data in the CSN tool is done.
+
 ## Update procedures
 ### Critical Sites data
 
