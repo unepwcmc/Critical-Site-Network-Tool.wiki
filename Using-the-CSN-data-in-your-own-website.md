@@ -10,7 +10,7 @@ Below is an example of a simple page that includes a map of the distribution of 
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-        <title>IUCN Red Data Book for Species</title>
+        <title>Demo page showing a species map from the CSN mapping services</title>
 		<script src="http://serverapi.arcgisonline.com/jsapi/arcgis/?v=2.1" type="text/javascript"></script>
 		<link href="http://serverapi.arcgisonline.com/jsapi/arcgis/2.1/js/dojo/dijit/themes/claro/claro.css" rel="stylesheet" type="text/css" >		
 		<script type="text/javascript">
@@ -23,21 +23,24 @@ Below is an example of a simple page that includes a map of the distribution of 
 		    var basemapURL= "http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer";
 		    var basemap = new esri.layers.ArcGISTiledMapServiceLayer(basemapURL);
 		    map.addLayer(basemap);
-			var rdbURL= "http://dev.unep-wcmc.org/ArcGIS/rest/services/IUCN/RDBSpecies/MapServer";
-			var rdbLayer = new esri.layers.ArcGISDynamicMapServiceLayer(rdbURL);
+			var speciesURL= "http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer";
+			var speciesLayer = new esri.layers.ArcGISDynamicMapServiceLayer(speciesURL);
 			var layerDefinitions = [];
-			layerDefinitions[0] = "ID_NO='10551'"; 
-			rdbLayer.setLayerDefinitions(layerDefinitions);
-			rdbLayer.setOpacity(0.7);
-			map.addLayer(rdbLayer);			
+			layerDefinitions[0] = "SpcRecID=3005"; 
+			speciesLayer.setLayerDefinitions(layerDefinitions);
+			speciesLayer.setVisibleLayers([0]);
+			speciesLayer.setOpacity(0.7);
+			map.addLayer(speciesLayer);			
 		  }
 		  dojo.addOnLoad(init);
 		</script>
     </head>
 	<body class="claro">
-		<h1>Showing data for the Bornean Gibbon <i>Hylobates muelleri</i></h1>
+		<h1>Showing data for the Bar-tailed Godwit <i>Limosa lapponica</i></h1>
 		<div id="mapDiv" style="width:900px; height:600px; border:1px solid #000;"></div>
 	</body>
 </html>`
+
+
 
 
