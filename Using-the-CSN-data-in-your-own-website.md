@@ -44,7 +44,9 @@ Below is an example of a simple page that includes a map of the distribution of 
 
 This simple example shows you how you can use one of the services that are available for a species, but you can also use any of the site based mapping services as well if you want. 
 
-There are also a number of simple table REST services that return information about species, critical sites or IWC sites. These are shown in the REST Services Directory as Tables. 
+## Incorporating data
+
+There are also a number of simple table REST services that return information about species, critical sites or IWC sites. These are shown in the REST Services Directory as Tables. These data services can be consumed either through native JSON calls or through the appropriate classes in the ArcGIS Server Web APIs.
 
 For example, the following REST call will return all of the information for Bar-tailed Godwit from the species table:
 [http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html](http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=json)
