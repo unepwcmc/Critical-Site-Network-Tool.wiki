@@ -1,6 +1,6 @@
 # Using the CSN data in your own website
 ## Incorporating maps
-All of the maps that are shown in the Critical Site Network tool are available to embed within your own website with no restrictions. The technology that is used to publish the maps is ESRI's ArcGIS Server technology and the maps are published as ESRI Map Services. These map services can be incorporated into websites using a number of free API's that are produced by ESRI. These ArcGIS Server Web APIS are fully documented here: [http://resources.arcgis.com/content/arcgisserver/web-apis](http://resources.arcgis.com/content/arcgisserver/web-apis). You have a choice of the technology that you use (Javascript, Flex or Silverlight) and a choice of the background maps data (Google Maps API, ESRI ArcGIS Online Content or Microsofts Bing Maps). 
+All of the maps that are shown in the Critical Site Network tool are available to embed within your own website in accordance with the terms and conditions set out below. The technology that is used to publish the maps is ESRI's ArcGIS Server technology and the maps are published as ESRI Map Services. These map services can be incorporated into websites using a number of free API's that are produced by ESRI. These ArcGIS Server Web APIS are fully documented here: [http://resources.arcgis.com/content/arcgisserver/web-apis](http://resources.arcgis.com/content/arcgisserver/web-apis). You have a choice of the technology that you use (Javascript, Flex or Silverlight) and a choice of the background maps data (Google Maps API, ESRI ArcGIS Online Content or Microsofts Bing Maps). 
 
 The main method for including maps into you own websites is to use one of the ESRI ArcGIS Server Web API's and to reference it in your own website. You can then add any of the services that are available from the REST Services Directory published at the following address: [http://dev.unep-wcmc.org/arcgis/rest/services](http://dev.unep-wcmc.org/arcgis/rest/services). These REST map services are fully documented here [[REST Services Description]].
 
@@ -50,3 +50,12 @@ For example, the following REST call will return all of the information for Bar-
 [http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html](http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=json)
 
 This can be used with a QueryTask class to retrieve the data in a web page. See [ArcGIS Server Javascript Web API - QueryTask Class](http://help.arcgis.com/en/webapi/javascript/arcgis/help/jsapi_start.htm).
+
+## Conditions of use
+The use of the mapping and data services is on acceptance of the following use conditions:
+
+1. The user accepts the general Data License Terms and Conditions available in the CSN User Manual (downloadable from here: [http://dev.unep-wcmc.org/csn/usermanual.doc](http://dev.unep-wcmc.org/csn/usermanual.doc)
+
+2. The following text must appear on any page that is using maps or data from the CSN Web Services:
+
+ 'The maps/data used in this page have been provided from the Wings Over Wetlands project through the Critical Sites Network Tool Web Services. For more information contact szabolcs.nagy@wetlands.org'
