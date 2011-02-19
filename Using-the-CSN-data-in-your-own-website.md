@@ -11,29 +11,29 @@ Below is an example of a simple page that includes a map of the distribution of 
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <title>Demo page showing a species map from the CSN mapping services</title>
-		<script src="http://serverapi.arcgisonline.com/jsapi/arcgis/?v=2.1" type="text/javascript"></script>
-		<link href="http://serverapi.arcgisonline.com/jsapi/arcgis/2.1/js/dojo/dijit/themes/claro/claro.css" rel="stylesheet" type="text/css" >		
-		<script type="text/javascript">
-		  dojo.require("esri.map");
-		  var map;
-		  function init() 
-		  {
-		  	var startExtent=new esri.geometry.Extent(-14000000,-10000000,14000000,14000000,new esri.SpatialReference({wkid:102100}));
-		    map = new esri.Map("mapDiv",{extent:startExtent});
-		    var basemapURL= "http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer";
-		    var basemap = new esri.layers.ArcGISTiledMapServiceLayer(basemapURL);
-		    map.addLayer(basemap);
-			var speciesURL= "http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer";
-			var speciesLayer = new esri.layers.ArcGISDynamicMapServiceLayer(speciesURL);
-			var layerDefinitions = [];
-			layerDefinitions[0] = "SpcRecID=3005"; 
-			speciesLayer.setLayerDefinitions(layerDefinitions);
-			speciesLayer.setVisibleLayers([0]);
-			speciesLayer.setOpacity(0.7);
-			map.addLayer(speciesLayer);			
-		  }
-		  dojo.addOnLoad(init);
-		</script>
+        <script src="http://serverapi.arcgisonline.com/jsapi/arcgis/?v=2.1" type="text/javascript"></script>
+	<link href="http://serverapi.arcgisonline.com/jsapi/arcgis/2.1/js/dojo/dijit/themes/claro/claro.css" rel="stylesheet" type="text/css" >		
+	<script type="text/javascript">
+	dojo.require("esri.map");
+	var map;
+	function init() 
+	{
+	     var startExtent=new esri.geometry.Extent(-14000000,-10000000,14000000,14000000,new esri.SpatialReference({wkid:102100}));
+	     map = new esri.Map("mapDiv",{extent:startExtent});
+	     var basemapURL= "http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer";
+	     var basemap = new esri.layers.ArcGISTiledMapServiceLayer(basemapURL);
+	     map.addLayer(basemap);
+             var speciesURL= "http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer";
+	     var speciesLayer = new esri.layers.ArcGISDynamicMapServiceLayer(speciesURL);
+	     var layerDefinitions = [];
+             layerDefinitions[0] = "SpcRecID=3005"; 
+	     speciesLayer.setLayerDefinitions(layerDefinitions);
+	     speciesLayer.setVisibleLayers([0]);
+	     speciesLayer.setOpacity(0.7);
+	     map.addLayer(speciesLayer);			
+        }
+	dojo.addOnLoad(init);
+	</script>
     </head>
 	<body class="claro">
 		<h1>Showing data for the Bar-tailed Godwit <i>Limosa lapponica</i></h1>
