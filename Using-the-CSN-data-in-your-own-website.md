@@ -58,8 +58,8 @@ The use of the mapping and data services is on acceptance of the following use c
 
 1. The user accepts the general Data License Terms and Conditions available in the CSN User Manual (downloadable from here: [http://dev.unep-wcmc.org/csn/usermanual.doc](http://dev.unep-wcmc.org/csn/usermanual.doc)
 
-2. The following text must appear on any page that is using maps or data from the CSN Web Services:
+1. The following text must appear on any page that is using maps or data from the CSN Web Services:
 
 **The maps/data used in this page have been provided from the Wings Over Wetlands project through the Critical Sites Network Tool Web Services. For more information contact Szabolcs Nagy at Wetlands International (szabolcs.nagy@wetlands.org)**
 
-3. All uses of the maps/data must be communicated to Szabolcs Nagy at Wetlands International (szabolcs.nagy@wetlands.org).
+1. All uses of the maps/data must be communicated to Szabolcs Nagy at Wetlands International (szabolcs.nagy@wetlands.org).
