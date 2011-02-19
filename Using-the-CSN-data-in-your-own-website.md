@@ -6,7 +6,8 @@ The main method for including maps into you own websites is to use one of the ES
 
 Below is an example of a simple page that includes a map of the distribution of Bar-tailed Godwit written using the ArcGIS Server Javascript Web API:
 
-`<html xmlns="http://www.w3.org/1999/xhtml">
+`
+<html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <title>Demo page showing a species map from the CSN mapping services</title>
