@@ -5,8 +5,7 @@ All of the maps that are shown in the Critical Site Network tool are available t
 The main method for including maps into you own websites is to use one of the ESRI ArcGIS Server Web API's and to reference it in your own website. You can then add any of the services that are available from the REST Services Directory published at the following address: [http://dev.unep-wcmc.org/arcgis/rest/services](http://dev.unep-wcmc.org/arcgis/rest/services). These REST map services are fully documented here [[REST Services Description]].
 
 Below is an example of a simple page that includes a map of the distribution of Bar-tailed Godwit written using the ArcGIS Server Javascript Web API:
-`<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
-"http://www.w3.org/TR/html4/loose.dtd">
+`
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -39,7 +38,8 @@ Below is an example of a simple page that includes a map of the distribution of 
 		<h1>Showing data for the Bar-tailed Godwit <i>Limosa lapponica</i></h1>
 		<div id="mapDiv" style="width:900px; height:600px; border:1px solid #000;"></div>
 	</body>
-</html>`
+</html>
+`
 
 This simple example shows you how you can use one of the services that are available for a species, but you can also use any of the site based mapping services as well if you want. 
 
