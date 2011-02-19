@@ -48,8 +48,4 @@ There are also a number of simple table REST services that return information ab
 For example, the following REST call will return all of the information for Bar-tailed Godwit from the species table:
 [http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html](http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html)
 
-This can be used with a QueryTask class to retrieve the data in a web page. See [ArcGIS Server Javascript Web API - QueryTask Class](http://help.arcgis.com/en/webapi/javascript/arcgis/help/jsapi_start.htm)
-
-
-
-
+This can be used with a QueryTask class to retrieve the data in a web page. See [ArcGIS Server Javascript Web API - QueryTask Class](http://help.arcgis.com/en/webapi/javascript/arcgis/help/jsapi_start.htm).
