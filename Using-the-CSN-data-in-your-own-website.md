@@ -5,7 +5,9 @@ All of the maps that are shown in the Critical Site Network tool are available t
 The main method for including maps into you own websites is to use one of the ESRI ArcGIS Server Web API's and to reference it in your own website. You can then add any of the services that are available from the REST Services Directory published at the following address: [http://dev.unep-wcmc.org/arcgis/rest/services](http://dev.unep-wcmc.org/arcgis/rest/services). These REST map services are fully documented here [[REST Services Description]].
 
 Below is an example of a simple page that includes a map of the distribution of Bar-tailed Godwit written using the ArcGIS Server Javascript Web API:
-`<html><head>
+
+`<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <title>Demo page showing a species map from the CSN mapping services</title>
 		<script src="http://serverapi.arcgisonline.com/jsapi/arcgis/?v=2.1" type="text/javascript"></script>
@@ -35,13 +37,15 @@ Below is an example of a simple page that includes a map of the distribution of 
 	<body class="claro">
 		<h1>Showing data for the Bar-tailed Godwit <i>Limosa lapponica</i></h1>
 		<div id="mapDiv" style="width:900px; height:600px; border:1px solid #000;"></div>
-	</body></html>`
+	</body>
+</html>
+`
 
 This simple example shows you how you can use one of the services that are available for a species, but you can also use any of the site based mapping services as well if you want. 
 
 There are also a number of simple table REST services that return information about species, critical sites or IWC sites. These are shown in the REST Services Directory as Tables. 
 
 For example, the following REST call will return all of the information for Bar-tailed Godwit from the species table:
-[http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html](http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html)
+[http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=html](http://dev.unep-wcmc.org/ArcGIS/rest/services/CSN/Species/MapServer/5/query?text=&geometry=&geometryType=esriGeometryPoint&inSR=&spatialRel=esriSpatialRelIntersects&relationParam=&objectIds=&where=SpcRecID%3D3005&time=&returnIdsOnly=false&returnGeometry=false&maxAllowableOffset=&outSR=&outFields=*&f=json)
 
 This can be used with a QueryTask class to retrieve the data in a web page. See [ArcGIS Server Javascript Web API - QueryTask Class](http://help.arcgis.com/en/webapi/javascript/arcgis/help/jsapi_start.htm).
