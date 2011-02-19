@@ -26,7 +26,6 @@ Below is an example of a simple page that includes a map of the distribution of 
 			var rdbURL= "http://dev.unep-wcmc.org/ArcGIS/rest/services/IUCN/RDBSpecies/MapServer";
 			var rdbLayer = new esri.layers.ArcGISDynamicMapServiceLayer(rdbURL);
 			var layerDefinitions = [];
-//			layerDefinitions[0] = "BINOMIAL='Hylobates muelleri'"; 
 			layerDefinitions[0] = "ID_NO='10551'"; 
 			rdbLayer.setLayerDefinitions(layerDefinitions);
 			rdbLayer.setOpacity(0.7);
