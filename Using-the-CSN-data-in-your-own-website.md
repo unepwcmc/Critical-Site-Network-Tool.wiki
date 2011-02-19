@@ -6,7 +6,7 @@ The main method for including maps into you own websites is to use one of the ES
 
 Below is an example of a simple page that includes a map of the distribution of Bar-tailed Godwit written using the ArcGIS Server Javascript Web API:
 
-`
+```
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -40,7 +40,7 @@ Below is an example of a simple page that includes a map of the distribution of 
 		<div id="mapDiv" style="width:900px; height:600px; border:1px solid #000;"></div>
 	</body>
 </html>
-`
+```
 
 This simple example shows you how you can use one of the services that are available for a species, but you can also use any of the site based mapping services as well if you want. 
 
