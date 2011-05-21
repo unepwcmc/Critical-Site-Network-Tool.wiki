@@ -24,7 +24,7 @@ The Flex Application can be deployed using the following procedure. If the appli
 
 1. In FlashBuilder compile the application (Project | Export Release build) to a suitable folder (e.g. /Users/andrewcottam/Sites/csn) - you will need to click on Choose Source Files… to make sure it compiles the source properly. Make sure that there are no Git locks otherwise it wont compile. If there are you need to delete them in Terminal.
 1. In the deployment folder delete the default.html file and rename the csn.html file to default.html
-1. Open the default.html file and paste in the following Google Tracking Code just before the '</head'> section:
+1. Open the default.html file and paste in the following Google Tracking Code just before the '\</head\> section:
 
 		<script type="text/javascript">
 
